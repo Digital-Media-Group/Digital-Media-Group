@@ -2,7 +2,7 @@
 
 # Hola, soy Carlos 👋
 
-Digital Media Group · Sevilla, España
+Digital Media Group · para el mundo
 
 *Piénsalo. Créalo. Hazlo crecer.*
 
